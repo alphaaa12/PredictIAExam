@@ -1,0 +1,501 @@
+id_student,subjects,hour_study,note_examen
+1,Framework et techniques Big Data,15,14
+2,Virtualisation et Cloud,12,12
+3,Développement Mobile,18,16
+4,Développement des applications réparties,10,11
+5,Machine Learning,20,17
+6,Sécurité informatique,14,13
+7,Architecture SOA et services Web,8,9
+8,Anglais,11,12
+9,Entreprenariat,6,8
+10,Préparation à l environement professionnel,9,10
+11,cross plateforme ionic vue js,16,14
+12,framework javascript vue.js,19,18
+13,Framework et techniques Big Data,7,7
+14,Virtualisation et Cloud,13,12
+15,Développement Mobile,20,19
+16,Développement des applications réparties,11,10
+17,Machine Learning,18,17
+18,Sécurité informatique,4,5
+19,Architecture SOA et services Web,14,13
+20,Anglais,17,16
+21,Entreprenariat,10,11
+22,Préparation à l environement professionnel,5,6
+23,cross plateforme ionic vue js,19,17
+24,framework javascript vue.js,12,13
+25,Framework et techniques Big Data,20,18
+26,Virtualisation et Cloud,8,9
+27,Développement Mobile,15,14
+28,Développement des applications réparties,18,17
+29,Machine Learning,6,6
+30,Sécurité informatique,17,15
+31,Architecture SOA et services Web,13,12
+32,Anglais,9,10
+33,Entreprenariat,14,13
+34,Préparation à l environement professionnel,3,4
+35,cross plateforme ionic vue js,11,11
+36,framework javascript vue.js,20,19
+37,Framework et techniques Big Data,10,10
+38,Virtualisation et Cloud,16,15
+39,Développement Mobile,13,13
+40,Développement des applications réparties,7,7
+41,Machine Learning,19,18
+42,Sécurité informatique,15,14
+43,Architecture SOA et services Web,8,8
+44,Anglais,12,12
+45,Entreprenariat,18,16
+46,Préparation à l environement professionnel,11,11
+47,cross plateforme ionic vue js,20,18
+48,framework javascript vue.js,9,9
+49,Framework et techniques Big Data,17,16
+50,Virtualisation et Cloud,5,5
+51,Développement Mobile,14,13
+52,Développement des applications réparties,16,15
+53,Machine Learning,12,12
+54,Sécurité informatique,20,19
+55,Architecture SOA et services Web,18,17
+56,Anglais,4,5
+57,Entreprenariat,15,14
+58,Préparation à l environement professionnel,13,12
+59,cross plateforme ionic vue js,7,7
+60,framework javascript vue.js,19,18
+61,Framework et techniques Big Data,16,15
+62,Virtualisation et Cloud,20,19
+63,Développement Mobile,8,8
+64,Développement des applications réparties,17,16
+65,Machine Learning,11,11
+66,Sécurité informatique,10,10
+67,Architecture SOA et services Web,20,18
+68,Anglais,18,17
+69,Entreprenariat,3,3
+70,Préparation à l environement professionnel,14,13
+71,cross plateforme ionic vue js,12,12
+72,framework javascript vue.js,6,6
+73,Framework et techniques Big Data,19,18
+74,Virtualisation et Cloud,17,16
+75,Développement Mobile,11,10
+76,Développement des applications réparties,20,19
+77,Machine Learning,13,13
+78,Sécurité informatique,9,9
+79,Architecture SOA et services Web,18,17
+80,Anglais,15,14
+81,Entreprenariat,20,18
+82,Préparation à l environement professionnel,10,10
+83,cross plateforme ionic vue js,5,5
+84,framework javascript vue.js,16,15
+85,Framework et techniques Big Data,12,12
+86,Virtualisation et Cloud,19,18
+87,Développement Mobile,7,7
+88,Développement des applications réparties,18,17
+89,Machine Learning,20,20
+90,Sécurité informatique,14,13
+91,Architecture SOA et services Web,6,6
+92,Anglais,19,18
+93,Entreprenariat,13,12
+94,Préparation à l environement professionnel,17,16
+95,cross plateforme ionic vue js,20,19
+96,framework javascript vue.js,8,8
+97,Framework et techniques Big Data,18,17
+98,Virtualisation et Cloud,11,11
+99,Développement Mobile,5,5
+100,framework javascript vue.js,20,19
+101,Framework et techniques Big Data,14,13
+102,Virtualisation et Cloud,9,9
+103,Développement Mobile,17,16
+104,Développement des applications réparties,12,11
+105,Machine Learning,19,18
+106,Sécurité informatique,6,6
+107,Architecture SOA et services Web,15,14
+108,Anglais,20,19
+109,Entreprenariat,8,8
+110,Préparation à l environement professionnel,13,12
+111,cross plateforme ionic vue js,18,17
+112,framework javascript vue.js,10,10
+113,Framework et techniques Big Data,4,4
+114,Virtualisation et Cloud,16,15
+115,Développement Mobile,11,11
+116,Développement des applications réparties,20,19
+117,Machine Learning,7,7
+118,Sécurité informatique,18,17
+119,Architecture SOA et services Web,12,12
+120,Anglais,5,5
+121,Entreprenariat,17,16
+122,Préparation à l environement professionnel,19,18
+123,cross plateforme ionic vue js,9,9
+124,framework javascript vue.js,14,13
+125,Framework et techniques Big Data,20,19
+126,Virtualisation et Cloud,10,10
+127,Développement Mobile,16,15
+128,Développement des applications réparties,3,3
+129,Machine Learning,15,14
+130,Sécurité informatique,11,11
+131,Architecture SOA et services Web,19,18
+132,Anglais,13,13
+133,Entreprenariat,6,6
+134,Préparation à l environement professionnel,18,17
+135,cross plateforme ionic vue js,12,12
+136,framework javascript vue.js,20,20
+137,Framework et techniques Big Data,8,8
+138,Virtualisation et Cloud,14,13
+139,Développement Mobile,19,18
+140,Développement des applications réparties,11,11
+141,Machine Learning,17,16
+142,Sécurité informatique,4,4
+143,Architecture SOA et services Web,16,15
+144,Anglais,10,10
+145,Entreprenariat,20,19
+146,Préparation à l environement professionnel,7,7
+147,cross plateforme ionic vue js,15,14
+148,framework javascript vue.js,13,13
+149,Framework et techniques Big Data,18,17
+150,Virtualisation et Cloud,6,6
+151,Développement Mobile,12,12
+152,Développement des applications réparties,19,18
+153,Machine Learning,9,9
+154,Sécurité informatique,20,19
+155,Architecture SOA et services Web,5,5
+156,Anglais,17,16
+157,Entreprenariat,11,11
+158,Préparation à l environement professionnel,16,15
+159,cross plateforme ionic vue js,20,20
+160,framework javascript vue.js,8,8
+161,Framework et techniques Big Data,13,12
+162,Virtualisation et Cloud,19,18
+163,Développement Mobile,4,4
+164,Développement des applications réparties,15,14
+165,Machine Learning,20,19
+166,Sécurité informatique,10,10
+167,Architecture SOA et services Web,18,17
+168,Anglais,14,14
+169,Entreprenariat,7,7
+170,Préparation à l environement professionnel,12,11
+171,cross plateforme ionic vue js,17,16
+172,framework javascript vue.js,6,6
+173,Framework et techniques Big Data,19,18
+174,Virtualisation et Cloud,11,11
+175,Développement Mobile,20,19
+176,Développement des applications réparties,8,8
+177,Machine Learning,16,15
+178,Sécurité informatique,13,13
+179,Architecture SOA et services Web,3,3
+180,Anglais,18,17
+181,Entreprenariat,15,14
+182,Préparation à l environement professionnel,20,19
+183,cross plateforme ionic vue js,10,10
+184,framework javascript vue.js,14,13
+185,Framework et techniques Big Data,5,5
+186,Virtualisation et Cloud,17,16
+187,Développement Mobile,9,9
+188,Développement des applications réparties,18,17
+189,Machine Learning,12,12
+190,Sécurité informatique,19,18
+191,Architecture SOA et services Web,11,11
+192,Anglais,6,6
+193,Entreprenariat,16,15
+194,Préparation à l environement professionnel,8,8
+195,cross plateforme ionic vue js,20,19
+196,framework javascript vue.js,15,14
+197,Framework et techniques Big Data,10,10
+198,Virtualisation et Cloud,20,20
+199,Développement Mobile,7,7
+200,Développement des applications réparties,14,13
+201,Machine Learning,18,17
+202,Sécurité informatique,5,5
+203,Architecture SOA et services Web,17,16
+204,Anglais,11,11
+205,Entreprenariat,19,18
+206,Préparation à l environement professionnel,4,4
+207,cross plateforme ionic vue js,13,12
+208,framework javascript vue.js,20,19
+209,Framework et techniques Big Data,16,15
+210,Virtualisation et Cloud,8,8
+211,Développement Mobile,15,14
+212,Développement des applications réparties,20,19
+213,Machine Learning,6,6
+214,Sécurité informatique,14,13
+215,Architecture SOA et services Web,19,18
+216,Anglais,9,9
+217,Entreprenariat,12,12
+218,Préparation à l environement professionnel,18,17
+219,cross plateforme ionic vue js,7,7
+220,framework javascript vue.js,17,16
+221,Framework et techniques Big Data,11,11
+222,Virtualisation et Cloud,20,19
+223,Développement Mobile,13,13
+224,Développement des applications réparties,5,5
+225,Machine Learning,19,18
+226,Sécurité informatique,10,10
+227,Architecture SOA et services Web,16,15
+228,Anglais,20,20
+229,Entreprenariat,4,4
+230,Préparation à l environement professionnel,15,14
+231,cross plateforme ionic vue js,18,17
+232,framework javascript vue.js,9,9
+233,Framework et techniques Big Data,20,19
+234,Virtualisation et Cloud,12,12
+235,Développement Mobile,6,6
+236,Développement des applications réparties,17,16
+237,Machine Learning,14,14
+238,Sécurité informatique,8,8
+239,Architecture SOA et services Web,20,19
+240,Anglais,13,12
+241,Entreprenariat,18,17
+242,Préparation à l environement professionnel,11,11
+243,cross plateforme ionic vue js,3,3
+244,framework javascript vue.js,16,15
+245,Framework et techniques Big Data,19,18
+246,Virtualisation et Cloud,7,7
+247,Développement Mobile,20,19
+248,Développement des applications réparties,10,10
+249,Machine Learning,15,14
+250,Sécurité informatique,17,16
+251,Architecture SOA et services Web,6,6
+252,Anglais,19,18
+253,Entreprenariat,9,9
+254,Préparation à l environement professionnel,20,19
+255,cross plateforme ionic vue js,14,13
+256,framework javascript vue.js,5,5
+257,Framework et techniques Big Data,12,12
+258,Virtualisation et Cloud,18,17
+259,Développement Mobile,8,8
+260,Développement des applications réparties,16,15
+261,Machine Learning,20,20
+262,Sécurité informatique,11,11
+263,Architecture SOA et services Web,13,12
+264,Anglais,4,4
+265,Entreprenariat,17,16
+266,Préparation à l environement professionnel,19,18
+267,cross plateforme ionic vue js,10,10
+268,framework javascript vue.js,20,19
+269,Framework et techniques Big Data,7,7
+270,Virtualisation et Cloud,15,14
+271,Développement Mobile,18,17
+272,Développement des applications réparties,9,9
+273,Machine Learning,13,13
+274,Sécurité informatique,20,19
+275,Architecture SOA et services Web,8,8
+276,Anglais,16,15
+277,Entreprenariat,12,12
+278,Préparation à l environement professionnel,6,6
+279,cross plateforme ionic vue js,19,18
+280,framework javascript vue.js,11,11
+281,Framework et techniques Big Data,17,16
+282,Virtualisation et Cloud,3,3
+283,Développement Mobile,14,13
+284,Développement des applications réparties,20,19
+285,Machine Learning,10,10
+286,Sécurité informatique,18,17
+287,Architecture SOA et services Web,15,14
+288,Anglais,7,7
+289,Entreprenariat,20,19
+290,Préparation à l environement professionnel,13,12
+291,cross plateforme ionic vue js,5,5
+292,framework javascript vue.js,19,18
+293,Framework et techniques Big Data,9,9
+294,Virtualisation et Cloud,16,15
+295,Développement Mobile,20,20
+296,Développement des applications réparties,6,6
+297,Machine Learning,17,16
+298,Sécurité informatique,12,12
+299,Architecture SOA et services Web,4,4
+300,Anglais,18,17
+301,Entreprenariat,14,13
+302,Préparation à l environement professionnel,20,19
+303,cross plateforme ionic vue js,8,8
+304,framework javascript vue.js,15,14
+305,Framework et techniques Big Data,11,11
+306,Virtualisation et Cloud,19,18
+307,Développement Mobile,5,5
+308,Développement des applications réparties,13,12
+309,Machine Learning,20,19
+310,Sécurité informatique,7,7
+311,Architecture SOA et services Web,17,16
+312,Anglais,10,10
+313,Entreprenariat,16,15
+314,Préparation à l environement professionnel,9,9
+315,cross plateforme ionic vue js,20,19
+316,framework javascript vue.js,12,12
+317,Framework et techniques Big Data,18,17
+318,Virtualisation et Cloud,6,6
+319,Développement Mobile,15,14
+320,Développement des applications réparties,19,18
+321,Machine Learning,8,8
+322,Sécurité informatique,14,13
+323,Architecture SOA et services Web,20,20
+324,Anglais,11,11
+325,Entreprenariat,5,5
+326,Préparation à l environement professionnel,17,16
+327,cross plateforme ionic vue js,13,12
+328,framework javascript vue.js,4,4
+329,Framework et techniques Big Data,20,19
+330,Virtualisation et Cloud,10,10
+331,Développement Mobile,16,15
+332,Développement des applications réparties,7,7
+333,Machine Learning,19,18
+334,Sécurité informatique,15,14
+335,Architecture SOA et services Web,9,9
+336,Anglais,20,19
+337,Entreprenariat,18,17
+338,Préparation à l environement professionnel,3,3
+339,cross plateforme ionic vue js,14,13
+340,framework javascript vue.js,17,16
+341,Framework et techniques Big Data,6,6
+342,Virtualisation et Cloud,13,12
+343,Développement Mobile,20,19
+344,Développement des applications réparties,11,11
+345,Machine Learning,16,15
+346,Sécurité informatique,8,8
+347,Architecture SOA et services Web,19,18
+348,Anglais,12,12
+349,Entreprenariat,7,7
+350,Préparation à l environement professionnel,18,17
+351,cross plateforme ionic vue js,20,20
+352,framework javascript vue.js,10,10
+353,Framework et techniques Big Data,15,14
+354,Virtualisation et Cloud,4,4
+355,Développement Mobile,17,16
+356,Développement des applications réparties,14,13
+357,Machine Learning,9,9
+358,Sécurité informatique,20,19
+359,Architecture SOA et services Web,11,11
+360,Anglais,5,5
+361,Entreprenariat,19,18
+362,Préparation à l environement professionnel,16,15
+363,cross plateforme ionic vue js,6,6
+364,framework javascript vue.js,18,17
+365,Framework et techniques Big Data,13,12
+366,Virtualisation et Cloud,20,19
+367,Développement Mobile,8,8
+368,Développement des applications réparties,15,14
+369,Machine Learning,12,12
+370,Sécurité informatique,17,16
+371,Architecture SOA et services Web,10,10
+372,Anglais,19,18
+373,Entreprenariat,3,3
+374,Préparation à l environement professionnel,14,13
+375,cross plateforme ionic vue js,20,19
+376,framework javascript vue.js,7,7
+377,Framework et techniques Big Data,16,15
+378,Virtualisation et Cloud,11,11
+379,Développement Mobile,19,18
+380,Développement des applications réparties,4,4
+381,Machine Learning,18,17
+382,Sécurité informatique,9,9
+383,Architecture SOA et services Web,15,14
+384,Anglais,20,20
+385,Entreprenariat,13,12
+386,Préparation à l environement professionnel,5,5
+387,cross plateforme ionic vue js,17,16
+388,framework javascript vue.js,14,13
+389,Framework et techniques Big Data,8,8
+390,Virtualisation et Cloud,19,18
+391,Développement Mobile,12,12
+392,Développement des applications réparties,18,17
+393,Machine Learning,6,6
+394,Sécurité informatique,16,15
+395,Architecture SOA et services Web,20,19
+396,Anglais,10,10
+397,Entreprenariat,15,14
+398,Préparation à l environement professionnel,11,11
+399,cross plateforme ionic vue js,4,4
+400,framework javascript vue.js,19,18
+401,Framework et techniques Big Data,17,16
+402,Virtualisation et Cloud,7,7
+403,Développement Mobile,13,12
+404,Développement des applications réparties,20,19
+405,Machine Learning,10,10
+406,Sécurité informatique,18,17
+407,Architecture SOA et services Web,5,5
+408,Anglais,14,13
+409,Entreprenariat,20,19
+410,Préparation à l environement professionnel,8,8
+411,cross plateforme ionic vue js,16,15
+412,framework javascript vue.js,11,11
+413,Framework et techniques Big Data,19,18
+414,Virtualisation et Cloud,9,9
+415,Développement Mobile,20,20
+416,Développement des applications réparties,6,6
+417,Machine Learning,15,14
+418,Sécurité informatique,12,12
+419,Architecture SOA et services Web,17,16
+420,Anglais,3,3
+421,Entreprenariat,18,17
+422,Préparation à l environement professionnel,13,12
+423,cross plateforme ionic vue js,7,7
+424,framework javascript vue.js,20,19
+425,Framework et techniques Big Data,10,10
+426,Virtualisation et Cloud,16,15
+427,Développement Mobile,14,13
+428,Développement des applications réparties,19,18
+429,Machine Learning,5,5
+430,Sécurité informatique,11,11
+431,Architecture SOA et services Web,20,19
+432,Anglais,8,8
+433,Entreprenariat,17,16
+434,Préparation à l environement professionnel,15,14
+435,cross plateforme ionic vue js,9,9
+436,framework javascript vue.js,13,12
+437,Framework et techniques Big Data,20,19
+438,Virtualisation et Cloud,6,6
+439,Développement Mobile,18,17
+440,Développement des applications réparties,12,12
+441,Machine Learning,19,18
+442,Sécurité informatique,4,4
+443,Architecture SOA et services Web,14,13
+444,Anglais,17,16
+445,Entreprenariat,10,10
+446,Préparation à l environement professionnel,20,19
+447,cross plateforme ionic vue js,11,11
+448,framework javascript vue.js,5,5
+449,Framework et techniques Big Data,16,15
+450,Virtualisation et Cloud,18,17
+451,Développement Mobile,7,7
+452,Développement des applications réparties,13,12
+453,Machine Learning,20,20
+454,Sécurité informatique,15,14
+455,Architecture SOA et services Web,8,8
+456,Anglais,19,18
+457,Entreprenariat,6,6
+458,Préparation à l environement professionnel,17,16
+459,cross plateforme ionic vue js,12,12
+460,framework javascript vue.js,3,3
+461,Framework et techniques Big Data,14,13
+462,Virtualisation et Cloud,20,19
+463,Développement Mobile,9,9
+464,Développement des applications réparties,16,15
+465,Machine Learning,11,11
+466,Sécurité informatique,19,18
+467,Architecture SOA et services Web,13,12
+468,Anglais,6,6
+469,Entreprenariat,18,17
+470,Préparation à l environement professionnel,10,10
+471,cross plateforme ionic vue js,20,19
+472,framework javascript vue.js,15,14
+473,Framework et techniques Big Data,8,8
+474,Virtualisation et Cloud,17,16
+475,Développement Mobile,5,5
+476,Développement des applications réparties,19,18
+477,Machine Learning,14,13
+478,Sécurité informatique,7,7
+479,Architecture SOA et services Web,18,17
+480,Anglais,11,11
+481,Entreprenariat,20,19
+482,Préparation à l environement professionnel,4,4
+483,cross plateforme ionic vue js,16,15
+484,framework javascript vue.js,9,9
+485,Framework et techniques Big Data,19,18
+486,Virtualisation et Cloud,12,12
+487,Développement Mobile,17,16
+488,Développement des applications réparties,6,6
+489,Machine Learning,13,12
+490,Sécurité informatique,20,19
+491,Architecture SOA et services Web,10,10
+492,Anglais,15,14
+493,Entreprenariat,8,8
+494,Préparation à l environement professionnel,19,18
+495,cross plateforme ionic vue js,14,13
+496,framework javascript vue.js,20,20
+497,Framework et techniques Big Data,5,5
+498,Virtualisation et Cloud,18,17
+499,Développement Mobile,11,11
+500,framework javascript vue.js,16,15
